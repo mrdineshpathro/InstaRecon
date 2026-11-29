@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="InstaRecon logo">
+  <title>InstaRecon - Ethical OSINT</title>
+  <defs>
+    <!-- Instagram-style gradient -->
+    <linearGradient id="igGradient" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#FEDA75"/>
+      <stop offset="25%"  stop-color="#FA7E1E"/>
+      <stop offset="50%"  stop-color="#D62976"/>
+      <stop offset="75%"  stop-color="#962FBF"/>
+      <stop offset="100%" stop-color="#4F5BD5"/>
+    </linearGradient>
+    <linearGradient id="cupGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%"   stop-color="#FFDD57"/>
+      <stop offset="100%" stop-color="#F5C518"/>
+    </linearGradient>
+    <clipPath id="roundedSquare">
+      <rect x="16" y="16" width="480" height="480" rx="112" ry="112"/>
+    </clipPath>
+  </defs>
+
+  <!-- Rounded square with the Instagram gradient -->
+  <g clip-path="url(#roundedSquare)">
+    <rect x="16" y="16" width="480" height="480" rx="112" ry="112" fill="url(#igGradient)"/>
+    <!-- subtle inner highlight -->
+    <rect x="16" y="16" width="480" height="480" rx="112" ry="112" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="6"/>
+  </g>
+
+  <!-- Camera shutter fused with magnifying glass (white line art) -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Shutter ring -->
+    <circle cx="240" cy="236" r="118"/>
+
+    <!-- Shutter blades: hexagonal iris opening -->
+    <path d="M240 148 L316 192 L316 280 L240 324 L164 280 L164 192 Z"
+          stroke-width="18"/>
+    <!-- Blade spokes connecting ring to the iris -->
+    <path d="M240 118 L240 148" stroke-width="18"/>
+    <path d="M343 178 L316 192" stroke-width="18"/>
+    <path d="M343 294 L316 280" stroke-width="18"/>
+    <path d="M240 354 L240 324" stroke-width="18"/>
+    <path d="M137 294 L164 280" stroke-width="18"/>
+    <path d="M137 178 L164 192" stroke-width="18"/>
+
+    <!-- Magnifying-glass handle fused to the shutter ring -->
+    <path d="M324 320 L404 400" stroke-width="30"/>
+    <path d="M324 320 L404 400" stroke="#FFFFFF" stroke-opacity="0.0" stroke-width="0"/>
+  </g>
+
+  <!-- Small yellow coffee-cup accent (Buy Me a Coffee) -->
+  <g transform="translate(344 96) rotate(12)">
+    <rect x="0" y="8" width="64" height="52" rx="10" fill="url(#cupGradient)" stroke="#1D1D1F" stroke-width="7"/>
+    <path d="M64 20 q18 0 18 16 t-18 16" fill="none" stroke="#1D1D1F" stroke-width="7" stroke-linecap="round"/>
+    <path d="M14 0 q6 -8 0 -14 M32 0 q6 -8 0 -14 M50 0 q6 -8 0 -14"
+          fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-opacity="0.9"/>
+  </g>
+</svg>

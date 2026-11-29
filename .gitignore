@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Secrets - NEVER commit session cookies
+.env
+.env.*
+!.env.example
+
+# InstaRecon runtime output
+logs/*.log
+reports/*
+!reports/.gitkeep
+logs/*
+!logs/.gitkeep
+core/**/__pycache__/
+ui/**/__pycache__/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+
+# Caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
