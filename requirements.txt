@@ -1,0 +1,29 @@
+# Instagram data retrieval (rate-limit respecting)
+instaloader>=4.14,<5
+
+# Terminal UI: panels, tables, spinners, progress bars, links
+rich>=13.7,<16
+
+# Data manipulation & CSV export
+pandas>=2.2,<4
+
+# Session-cookie / local configuration (.env)
+python-dotenv>=1.0,<2
+
+# Local sentiment analysis (no paid AI APIs)
+textblob>=0.18,<1
+
+# Optional stopword list for topic analysis (graceful fallback built in)
+nltk>=3.8,<4
+
+# Image handling & half-block QR rendering
+pillow>=10.3,<15
+
+# EXIF / GPS metadata parsing
+piexif>=1.1.3,<2
+
+# HTTP client for image downloads, bio-link scan and OSINT probes
+requests>=2.32,<3
+
+# ASCII banner font
+pyfiglet>=0.8.post1,<2
